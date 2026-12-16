@@ -9,7 +9,7 @@ const pino = require("pino")
 const { Boom } = require("@hapi/boom")
 const chalk = require("chalk")
 
-let ownerNumber = "16036316635@s.whatsapp.net"
+let ownerNumber = "XXXXXXXXXXX@s.whatsapp.net"
 let creatorName = "FRiO"
 let economyPath = './economyData.json'
 let currentRating = 'pg13'
@@ -30,7 +30,7 @@ async function startFrioBot() {
         console.log(chalk.yellow("Connection stabilizing... code appearing in 10s"))
         setTimeout(async () => {
             try {
-                const phoneNumber = "2348076874766"
+                const phoneNumber = "XXXXXXXXXXXX"
                 const code = await conn.requestPairingCode(phoneNumber.trim())
                 console.log(chalk.black(chalk.bgCyan(`Pairing Code: ${code}`)))
             } catch (e) {
